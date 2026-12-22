@@ -19,7 +19,7 @@ Native Windows applications with .NET and Python
 </td>
 <td width="33%" align="center" valign="top">
 <h3>🌐 Web</h3>
-Web apps and installable PWAs that run in the browser
+Web apps and installable PWAs that also work offline
 </td>
 <td width="33%" align="center" valign="top">
 <h3>🎨 Design</h3>
@@ -66,7 +66,7 @@ Interfaces that stay clear, calm and easy to use
 <td width="50%" valign="top">
 <a href="https://github.com/dwohlgemuth-link/svg-color-analyzer"><img src="assets/svg-color-analyzer.png" width="100%" alt="🎨 SVG Color Analyzer"></a>
 <h3 align="center">🎨 SVG Color Analyzer</h3>
-<p align="center">A single-file PWA that parses SVG graphics and calculates the pixel-by-pixel color distribution using Euclidean distance tolerance.</p>
+<p align="center">An installable PWA that works offline, parses SVG graphics and calculates the pixel-by-pixel color distribution using Euclidean distance tolerance.</p>
 <p align="center"><code>HTML</code> <code>JavaScript</code> <code>PWA</code></p>
 <p align="center">
 <a href="https://dwohlgemuth-link.github.io/svg-color-analyzer/"><img src="https://img.shields.io/badge/Live_App-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App"></a>
@@ -76,7 +76,7 @@ Interfaces that stay clear, calm and easy to use
 <td width="50%" valign="top">
 <a href="https://github.com/dwohlgemuth-link/uic-wagon-number-calculator"><img src="assets/uic-wagon-calculator.png" width="100%" alt="🚂 UIC Wagon Number Calculator"></a>
 <h3 align="center">🚂 UIC Wagon Number Calculator</h3>
-<p align="center">A bilingual (EN/DE), installable PWA that computes the check digit of European railway wagon numbers using the Luhn algorithm.</p>
+<p align="center">A bilingual (EN/DE), installable PWA that works offline and computes the check digit of European railway wagon numbers using the Luhn algorithm.</p>
 <p align="center"><code>HTML</code> <code>JavaScript</code> <code>PWA</code></p>
 <p align="center">
 <a href="https://dwohlgemuth-link.github.io/uic-wagon-number-calculator/"><img src="https://img.shields.io/badge/Live_App-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App"></a>
