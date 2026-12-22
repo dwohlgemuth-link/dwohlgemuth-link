@@ -1,71 +1,96 @@
-# Hi there, I'm Damon! 👋
+<p align="center">
+  <img src="assets/header.png" width="100%" alt="Damon C. Wohlgemuth-Link: Software Engineer, Web and Desktop Developer, UI/UX Designer">
+</p>
 
-### Software Engineer • Web & Desktop Developer • UI/UX Designer
+<p align="center">
+  <a href="https://www.linkedin.com/in/damonconnorlink/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://github.com/dwohlgemuth-link?tab=repositories"><img src="https://img.shields.io/badge/Repositories-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"></a>
+</p>
 
-I build clean, fast and user-friendly software: **web apps and PWAs** that run in the browser, and **native Windows desktop applications** with .NET and Python. With a strong focus on UI/UX design, I love turning complex problems into intuitive tools.
+## 👋 Hi there, I'm Damon!
 
----
+I build clean, fast and user-friendly software. With a strong focus on UI/UX design, I love turning complex problems into intuitive tools.
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<h3>🖥️ Desktop</h3>
+Native Windows applications with .NET and Python
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🌐 Web</h3>
+Web apps and installable PWAs that run in the browser
+</td>
+<td width="33%" align="center" valign="top">
+<h3>🎨 Design</h3>
+Interfaces that stay clear, calm and easy to use
+</td>
+</tr>
+</table>
 
 ## 🚀 Featured Work
 
-### 🖥️ Windows Desktop
+### Windows Desktop
 
-#### 🔊 [Sonos Windows Bridge](https://github.com/dwohlgemuth-link/SonosWindowsBridge)
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dwohlgemuth-link/SonosWindowsBridge"><img src="https://raw.githubusercontent.com/dwohlgemuth-link/SonosWindowsBridge/HEAD/docs/images/banner.png" width="100%" alt="🔊 Sonos Windows Bridge"></a>
+<h3 align="center">🔊 Sonos Windows Bridge</h3>
+<p align="center">Stream your PC audio to Sonos as lossless WAV or AAC, with per-app capture and multiroom control. Local network only, no cloud.</p>
+<p align="center"><code>C#</code> <code>.NET 10</code> <code>WinUI 3</code></p>
+<p align="center">
+<a href="https://github.com/dwohlgemuth-link/SonosWindowsBridge/releases/latest"><img src="https://img.shields.io/github/v/release/dwohlgemuth-link/SonosWindowsBridge?style=for-the-badge&label=Download&color=2ea043&logo=github" alt="Download latest release"></a>
+<a href="https://dwohlgemuth-link.github.io/SonosWindowsBridge/"><img src="https://img.shields.io/badge/Website-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://github.com/dwohlgemuth-link/SonosWindowsBridge"><img src="https://img.shields.io/badge/Source-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dwohlgemuth-link/NetMonitor"><img src="https://raw.githubusercontent.com/dwohlgemuth-link/NetMonitor/HEAD/docs/images/banner.png" width="100%" alt="📡 NetMonitor"></a>
+<h3 align="center">📡 NetMonitor</h3>
+<p align="center">Watches your internet line around the clock: outages, packet loss and speed tests, documented for your provider. No account, no telemetry.</p>
+<p align="center"><code>Python</code> <code>PySide6</code> <code>SQLite</code></p>
+<p align="center">
+<a href="https://github.com/dwohlgemuth-link/NetMonitor/releases/latest"><img src="https://img.shields.io/github/v/release/dwohlgemuth-link/NetMonitor?style=for-the-badge&label=Download&color=2ea043&logo=github" alt="Download latest release"></a>
+<a href="https://dwohlgemuth-link.github.io/NetMonitor/"><img src="https://img.shields.io/badge/Website-0969da?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"></a>
+<a href="https://github.com/dwohlgemuth-link/NetMonitor"><img src="https://img.shields.io/badge/Source-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+</p>
+</td>
+</tr>
+</table>
 
-Stream your PC audio to Sonos speakers as lossless WAV or AAC, with per-app capture and multiroom control. Everything stays on your local network, with no cloud involved.
+### Web Apps & PWAs
 
-`.NET 10` · `C#` · `WinUI 3`
-
-[Project page](https://dwohlgemuth-link.github.io/SonosWindowsBridge/) · [Latest release](https://github.com/dwohlgemuth-link/SonosWindowsBridge/releases/latest) · [Source code](https://github.com/dwohlgemuth-link/SonosWindowsBridge)
-
-#### 📡 [NetMonitor](https://github.com/dwohlgemuth-link/NetMonitor)
-
-Monitor your internet line around the clock: outages, packet loss and speed tests, documented in a report for your provider. Local only, with no account and no telemetry.
-
-`Python` · `PySide6` · `SQLite`
-
-[Project page](https://dwohlgemuth-link.github.io/NetMonitor/) · [Latest release](https://github.com/dwohlgemuth-link/NetMonitor/releases/latest) · [Source code](https://github.com/dwohlgemuth-link/NetMonitor)
-
-### 🌐 Web Apps & PWAs
-
-#### 🎨 [SVG Color Analyzer](https://github.com/dwohlgemuth-link/svg-color-analyzer)
-
-A single-file PWA that parses SVG vector graphics and calculates the pixel-by-pixel color distribution using Euclidean distance tolerance.
-
-[Live app](https://dwohlgemuth-link.github.io/svg-color-analyzer/) · [Source code](https://github.com/dwohlgemuth-link/svg-color-analyzer)
-
-#### 🚂 [UIC Wagon Number Calculator](https://github.com/dwohlgemuth-link/uic-wagon-number-calculator)
-
-A bilingual (EN/DE), installable PWA that computes the check digit (*Selbstkontrollziffer*) of European railway wagon numbers using the Luhn algorithm.
-
-[Live app](https://dwohlgemuth-link.github.io/uic-wagon-number-calculator/) · [Source code](https://github.com/dwohlgemuth-link/uic-wagon-number-calculator)
-
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dwohlgemuth-link/svg-color-analyzer"><img src="assets/svg-color-analyzer.png" width="100%" alt="🎨 SVG Color Analyzer"></a>
+<h3 align="center">🎨 SVG Color Analyzer</h3>
+<p align="center">A single-file PWA that parses SVG graphics and calculates the pixel-by-pixel color distribution using Euclidean distance tolerance.</p>
+<p align="center"><code>HTML</code> <code>JavaScript</code> <code>PWA</code></p>
+<p align="center">
+<a href="https://dwohlgemuth-link.github.io/svg-color-analyzer/"><img src="https://img.shields.io/badge/Live_App-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App"></a>
+<a href="https://github.com/dwohlgemuth-link/svg-color-analyzer"><img src="https://img.shields.io/badge/Source-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dwohlgemuth-link/uic-wagon-number-calculator"><img src="assets/uic-wagon-calculator.png" width="100%" alt="🚂 UIC Wagon Number Calculator"></a>
+<h3 align="center">🚂 UIC Wagon Number Calculator</h3>
+<p align="center">A bilingual (EN/DE), installable PWA that computes the check digit of European railway wagon numbers using the Luhn algorithm.</p>
+<p align="center"><code>HTML</code> <code>JavaScript</code> <code>PWA</code></p>
+<p align="center">
+<a href="https://dwohlgemuth-link.github.io/uic-wagon-number-calculator/"><img src="https://img.shields.io/badge/Live_App-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live App"></a>
+<a href="https://github.com/dwohlgemuth-link/uic-wagon-number-calculator"><img src="https://img.shields.io/badge/Source-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+</p>
+</td>
+</tr>
+</table>
 
 ## 🛠️ Tech Stack
 
-**Desktop**
+<table>
+<tr><td><b>Desktop</b></td><td><img src="https://skillicons.dev/icons?i=cs,dotnet,py,qt,sqlite" alt="cs, dotnet, py, qt, sqlite" height="48"></td></tr>
+<tr><td><b>Web</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react" alt="html, css, js, tailwind, react" height="48"></td></tr>
+<tr><td><b>Design &amp; Tools</b></td><td><img src="https://skillicons.dev/icons?i=figma,git,github" alt="figma, git, github" height="48"></td></tr>
+</table>
 
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
-![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt_(PySide6)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-
-**Design**
-
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-
----
-
-## 📫 Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/damonconnorlink/)
