@@ -2,7 +2,7 @@
 
 ### Software Engineer • Web & Desktop Developer • UI/UX Designer
 
-I build clean, fast and user-friendly software: **web apps and PWAs** that run in the browser, and **native Windows desktop applications** with .NET. With a strong focus on UI/UX design, I love turning complex problems into intuitive tools.
+I build clean, fast and user-friendly software: **web apps and PWAs** that run in the browser, and **native Windows desktop applications** with .NET and Python. With a strong focus on UI/UX design, I love turning complex problems into intuitive tools.
 
 ---
 
@@ -17,6 +17,14 @@ Stream your PC audio to Sonos speakers as lossless WAV or AAC, with per-app capt
 `.NET 10` · `C#` · `WinUI 3`
 
 [Project page](https://dwohlgemuth-link.github.io/SonosWindowsBridge/) · [Latest release](https://github.com/dwohlgemuth-link/SonosWindowsBridge/releases/latest) · [Source code](https://github.com/dwohlgemuth-link/SonosWindowsBridge)
+
+#### 📡 [NetMonitor](https://github.com/dwohlgemuth-link/NetMonitor)
+
+Monitor your internet line around the clock: outages, packet loss and speed tests, documented in a report for your provider. Local only, with no account and no telemetry.
+
+`Python` · `PySide6` · `SQLite`
+
+[Project page](https://dwohlgemuth-link.github.io/NetMonitor/) · [Latest release](https://github.com/dwohlgemuth-link/NetMonitor/releases/latest) · [Source code](https://github.com/dwohlgemuth-link/NetMonitor)
 
 ### 🌐 Web Apps & PWAs
 
@@ -41,6 +49,8 @@ A bilingual (EN/DE), installable PWA that computes the check digit (*Selbstkontr
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge)
 ![.NET 10](https://img.shields.io/badge/.NET_10-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![WinUI 3](https://img.shields.io/badge/WinUI_3-0078D4?style=for-the-badge)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Qt](https://img.shields.io/badge/Qt_(PySide6)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 **Web**
 
