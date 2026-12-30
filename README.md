@@ -86,6 +86,25 @@ Interfaces that stay clear, calm and easy to use
 </tr>
 </table>
 
+### Just for Fun
+
+<table>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/dwohlgemuth-link/graph-awakens"><img src="https://raw.githubusercontent.com/dwohlgemuth-link/graph-awakens/HEAD/docs/banner-en.png" width="100%" alt="👹 The Graph Awakens"></a>
+</td>
+<td width="50%" valign="middle">
+<h3 align="center">👹 The Graph Awakens</h3>
+<p align="center">Click one square on your GitHub graph and the page shatters. A roaring monster rises from the pieces. Completely useless, made with love.</p>
+<p align="center"><code>TypeScript</code> <code>Three.js</code> <code>Web Audio</code></p>
+<p align="center">
+<a href="https://dwohlgemuth-link.github.io/graph-awakens/"><img src="https://img.shields.io/badge/Try_it_live-6f42c1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Try it live"></a>
+<a href="https://github.com/dwohlgemuth-link/graph-awakens"><img src="https://img.shields.io/badge/Source-30363d?style=for-the-badge&logo=github&logoColor=white" alt="Source"></a>
+</p>
+</td>
+</tr>
+</table>
+
 ## 🛠️ Tech Stack
 
 <table>
